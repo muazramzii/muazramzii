@@ -19,7 +19,7 @@ I'm doing my internship at Secure LabX as an Assistant Software Engineer (Backen
 
 A photo booth that runs in the browser: pick one of 59 frames, take or upload photos, edit the result and download it. Built with HTML, CSS and JavaScript.
 
-**[Try it live](https://polaroid.kisahkitadigital.com)**
+**[Try it live](https://polaroid.kisahkitadigital.com)** · [Code](https://github.com/muazramzii/polaroid-booth)
 
 ## Selected projects
 
