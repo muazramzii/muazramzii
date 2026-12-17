@@ -13,6 +13,14 @@ I'm doing my internship at Secure LabX as an Assistant Software Engineer (Backen
 - **Databases:** MySQL, MariaDB, PostgreSQL, Supabase
 - **Tools:** Git, Docker, GitLab CI/CD, Cloudflare
 
+## Latest: Polaroid Booth
+
+[![Polaroid Booth frame picker](assets/polaroid-booth.jpg)](https://polaroid.kisahkitadigital.com)
+
+A photo booth that runs in the browser: pick one of 59 frames, take or upload photos, edit the result and download it. Built with HTML, CSS and JavaScript.
+
+**[Try it live](https://polaroid.kisahkitadigital.com)**
+
 ## Selected projects
 
 | Project | What it is | Built with |
