@@ -26,6 +26,7 @@ A photo booth that runs in the browser: pick one of 59 frames, take or upload ph
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [ARAMS](https://github.com/muazramzii/arams) ([live](https://arams.site)) | Research performance monitoring system for university faculty, my final-year project | PHP, MySQL |
+| [BuyTrail](https://github.com/muazramzii/BuyTrail) | Procure-to-pay system covering approvals, budgets, quotations, orders and payments | ASP.NET Core, SQL Server, React |
 | [NutriScan Clinical](https://github.com/muazramzii/nutriscan-clinical) | Team hackathon project: hospital meal monitoring with AI food recognition (I worked on the frontend) | Next.js, TypeScript, PostgreSQL |
 | [Tabara](https://github.com/muazramzii/tabara) | Personal finance app with AI spending help | React Native, Supabase, Gemini API |
 | [TugasHub](https://github.com/muazramzii/tugashub) | Multi-tenant task manager with Kanban boards and real-time chat | Node.js, Express, SQLite, Socket.IO |
